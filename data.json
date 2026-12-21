@@ -1,0 +1,1950 @@
+{
+ "version": 1,
+ "site": {},
+ "projects": [
+  {
+   "sl": "1",
+   "d": "Administration",
+   "a": "Manual Book To ERP Conversion",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "90%",
+    "90%",
+    "90%",
+    "90%",
+    "95%"
+   ],
+   "l": "Nasim Arman +2",
+   "o": "Optimize Value Chain",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "2",
+   "d": "Administration",
+   "a": "External Traceability",
+   "x": "Operational Excellence",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "20%",
+    "20%",
+    "20%",
+    "20%"
+   ],
+   "l": "Abu Sayed",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "3",
+   "d": "Administration",
+   "a": "Medical & Child Care Data Digitalization",
+   "x": "Operational Excellence",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "100%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "Shamim, Ronjeet",
+   "o": "Optimize Value Chain",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "4",
+   "d": "Administration",
+   "a": "Wastage Control",
+   "x": "Planet",
+   "k": "Ontime %",
+   "s": "2,700,000",
+   "y": [
+    "4,000,000",
+    "4,500,000",
+    "5,000,000",
+    "6,000,000",
+    "6,500,000"
+   ],
+   "l": "Ismail, Hossain",
+   "o": "Continuous Performance Improvement",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "5",
+   "d": "Administration",
+   "a": "Automatic Tea/Coffee Vending Machine",
+   "x": "People",
+   "k": "Audit Score",
+   "s": "New",
+   "y": [
+    "20%",
+    "20%",
+    "20%",
+    "20%",
+    "20%"
+   ],
+   "l": "Nasim Arman +1",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "6",
+   "d": "Administration",
+   "a": "Dining Satisfaction Survey",
+   "x": "People",
+   "k": "Audit Score",
+   "s": "New",
+   "y": [
+    "20%",
+    "20%",
+    "20%",
+    "20%",
+    "20%"
+   ],
+   "l": "Hossain, Sobur",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "7",
+   "d": "Administration",
+   "a": "Machine As Cleaner",
+   "x": "Planet",
+   "k": "Savings Amount",
+   "s": "New",
+   "y": [
+    "720,000",
+    "840,000",
+    "960,000",
+    "1,080,000",
+    "1,200,000"
+   ],
+   "l": "Yasin Mir, Nazmul",
+   "o": "Optimize Value Chain",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "8",
+   "d": "Asset & Procurement",
+   "a": "Savings From Purchase (All items) – purchase vs local price",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "New",
+   "y": [
+    "1,000,000",
+    "1,200,000",
+    "1,500,000",
+    "1,800,000",
+    "2,000,000"
+   ],
+   "l": "Md. Enamul Hoque",
+   "o": "Optimize Value Chain",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "9",
+   "d": "Asset & Procurement",
+   "a": "Preventive activities",
+   "x": "Operational Excellence",
+   "k": "Audit Score",
+   "s": "New",
+   "y": [
+    "70%",
+    "75%",
+    "80%",
+    "90%",
+    "100%"
+   ],
+   "l": "Md. Enamul Hoque",
+   "o": "Problem Thinking Culture",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "10",
+   "d": "Asset & Procurement",
+   "a": "Idle Asset Proper Utilization",
+   "x": "Cost Effectiveness",
+   "k": "Audit Score",
+   "s": "New",
+   "y": [
+    "10%",
+    "30%",
+    "35%",
+    "40%",
+    "50%"
+   ],
+   "l": "Md. Enamul Hoque",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "11",
+   "d": "Consumption",
+   "a": "Fabric Consumption & Wastage Reduction",
+   "x": "Cost Effectiveness",
+   "k": "Marker Efficiency %",
+   "s": "84%",
+   "y": [
+    "85%",
+    "86%",
+    "87%",
+    "88%",
+    "89%"
+   ],
+   "l": "Md. Hafizur Rahman +1",
+   "o": "Optimize Value Chain",
+   "b": "Efficiency / Wastage"
+  },
+  {
+   "sl": "12",
+   "d": "Consumption",
+   "a": "Thread Consumption Control",
+   "x": "Cost Effectiveness",
+   "k": "Wastage Reduction %",
+   "s": "18%",
+   "y": [
+    "15%",
+    "14%",
+    "13%",
+    "12%",
+    "11%"
+   ],
+   "l": "Md. Jahid Hasan Liton",
+   "o": "Optimize Value Chain",
+   "b": "Efficiency / Wastage"
+  },
+  {
+   "sl": "13",
+   "d": "Consumption",
+   "a": "Accessories Consumption Control",
+   "x": "Cost Effectiveness",
+   "k": "Wastage Reduction %",
+   "s": "8%",
+   "y": [
+    "7%",
+    "7%",
+    "6%",
+    "6%",
+    "5%"
+   ],
+   "l": "Md. Enamul Molla",
+   "o": "Optimize Value Chain",
+   "b": "Efficiency / Wastage"
+  },
+  {
+   "sl": "14",
+   "d": "Consumption",
+   "a": "Optimizing Fabric Consumption via Optitex Marker Efficiency",
+   "x": "Cost Effectiveness",
+   "k": "Optitex marker efficiency",
+   "s": "91%",
+   "y": [
+    "92%",
+    "93%",
+    "93.5%",
+    "94%",
+    "94%"
+   ],
+   "l": "Md. Hafizur Rahman",
+   "o": "Optimize Value Chain",
+   "b": "Efficiency / Wastage"
+  },
+  {
+   "sl": "15",
+   "d": "Human Resources",
+   "a": "Skill Validation for Staff %",
+   "x": "People",
+   "k": "Validation %",
+   "s": "80%",
+   "y": [
+    "85%",
+    "88%",
+    "90%",
+    "93%",
+    "95%"
+   ],
+   "l": "Wahiduzzaman Raad",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "16",
+   "d": "Human Resources",
+   "a": "Retention Rate",
+   "x": "People",
+   "k": "Ontime recruitment %",
+   "s": "88.83%",
+   "y": [
+    "90%",
+    "92%",
+    "93%",
+    "94%",
+    "95%"
+   ],
+   "l": "Wahiduzzaman Raad",
+   "o": "Employee Empowerment",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "17",
+   "d": "Human Resources",
+   "a": "Plan Leave % – Staff",
+   "x": "People",
+   "k": "Plan Leave %",
+   "s": "70%",
+   "y": [
+    "75%",
+    "80%",
+    "84%",
+    "88%",
+    "90%"
+   ],
+   "l": "Wahiduzzaman Raad",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "18",
+   "d": "Human Resources",
+   "a": "Plan Leave % – Worker",
+   "x": "People",
+   "k": "Plan Leave %",
+   "s": "60%",
+   "y": [
+    "60%",
+    "65%",
+    "70%",
+    "75%",
+    "80%"
+   ],
+   "l": "Wahiduzzaman Raad",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "19",
+   "d": "Human Resources",
+   "a": "HR Cost Optimization",
+   "x": "Cost Effectiveness",
+   "k": "Budget vs reality",
+   "s": "-5%",
+   "y": [
+    "0%",
+    "0%",
+    "0%",
+    "0%",
+    "0%"
+   ],
+   "l": "Wahiduzzaman Raad +2",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "20",
+   "d": "Industrial Engineering",
+   "a": "Innovation before PP sample submission",
+   "x": "Operational Excellence",
+   "k": "Duplication %",
+   "s": "New",
+   "y": [
+    "80%",
+    "85%",
+    "90%",
+    "95%",
+    "100%"
+   ],
+   "l": "Md. Razib Hasan +2",
+   "o": "Problem Thinking Culture",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "21",
+   "d": "Industrial Engineering",
+   "a": "SMV Optimization during paper layout",
+   "x": "Operational Excellence",
+   "k": "Optimized minute",
+   "s": "New",
+   "y": [
+    "100",
+    "110",
+    "120",
+    "130",
+    "140"
+   ],
+   "l": "Md. Mostafizur Rahman +10",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "22",
+   "d": "Industrial Engineering",
+   "a": "Innovation & Optimization in sewing floor",
+   "x": "Operational Excellence",
+   "k": "Savings from SMV reduction",
+   "s": "2.48 cr",
+   "y": [
+    "2.5 cr",
+    "3 cr",
+    "3.5 cr",
+    "4 cr",
+    "5 cr"
+   ],
+   "l": "Md. Razib Hasan +3",
+   "o": "Problem Thinking Culture",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "23",
+   "d": "Industrial Engineering",
+   "a": "Process Automation Rate",
+   "x": "Future Transformation",
+   "k": "Automation Rate",
+   "s": "12%",
+   "y": [
+    "13%",
+    "14%",
+    "15%",
+    "16%",
+    "17%"
+   ],
+   "l": "Md. Sumon Khandaker +7",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "24",
+   "d": "Industrial Engineering",
+   "a": "Process-wise operator skill up",
+   "x": "People",
+   "k": "Skill up number",
+   "s": "New",
+   "y": [
+    "1,032",
+    "1,720",
+    "2,408",
+    "3,096",
+    "3,784"
+   ],
+   "l": "Sumon Kumar Devonath +1",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "25",
+   "d": "Industrial Engineering",
+   "a": "IoT-Based Operator Skill Matrix",
+   "x": "Future Transformation",
+   "k": "Skill utilization rate",
+   "s": "New",
+   "y": [
+    "100%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "A. K. M Tahmid Hossain +2",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "26",
+   "d": "Industrial Engineering",
+   "a": "Line chief supervisor own source",
+   "x": "People",
+   "k": "Validate quantity",
+   "s": "New",
+   "y": [
+    "80%",
+    "85%",
+    "90%",
+    "95%",
+    "100%"
+   ],
+   "l": "Sumon Kumar Devonath +1",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "27",
+   "d": "Industrial Engineering",
+   "a": "Layout Implementation with RPW model",
+   "x": "Operational Excellence",
+   "k": "% manual vs RPW",
+   "s": "New",
+   "y": [
+    "20%",
+    "25%",
+    "30%",
+    "35%",
+    "50%"
+   ],
+   "l": "Kazi Fahim +3",
+   "o": "Promote The Changes",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "28",
+   "d": "Industrial Engineering",
+   "a": "Operational cost optimization",
+   "x": "Cost Effectiveness",
+   "k": "Budget vs reality",
+   "s": "-4.58%",
+   "y": [
+    "-4.00%",
+    "-3.90%",
+    "-3.80%",
+    "-3.70%",
+    "3.60%"
+   ],
+   "l": "Taohidul Haque +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "29",
+   "d": "Industrial Engineering",
+   "a": "SSD (Snowtex Sewing Data) Software implementation",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "100%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Md. Sumon Khandaker +4",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "30",
+   "d": "Industrial Engineering",
+   "a": "Cost savings through SMV analysis",
+   "x": "Cost Effectiveness",
+   "k": "Saving Amount",
+   "s": "New",
+   "y": [
+    "36,000,000",
+    "36,000,000",
+    "36,000,000",
+    "36,000,000",
+    "36,000,000"
+   ],
+   "l": "Md. Sumon Khandaker +4",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "31",
+   "d": "Logistic",
+   "a": "Manpower Budget / Departmental Cost",
+   "x": "Cost Effectiveness",
+   "k": "Budget vs reality",
+   "s": "-33%",
+   "y": [
+    "-10%",
+    "-5%",
+    "0%",
+    "0%",
+    "0%"
+   ],
+   "l": "Sahabuddin +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "32",
+   "d": "Logistic",
+   "a": "Working Hour Accuracy",
+   "x": "Operational Excellence",
+   "k": "Plan vs reality (WH)",
+   "s": "—",
+   "y": [
+    "12",
+    "12",
+    "12",
+    "12",
+    "12"
+   ],
+   "l": "Mofajjol Hossen +1",
+   "o": "Continuous Performance Improvement",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "33",
+   "d": "Logistic",
+   "a": "Wastage Control (carton, ribbon, roll, bonding)",
+   "x": "Planet",
+   "k": "Savings %",
+   "s": "2,941,160",
+   "y": [
+    "2,891,100",
+    "2,831,100",
+    "2,751,100",
+    "2,681,100",
+    "2,621,100"
+   ],
+   "l": "Ariful Islam +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "34",
+   "d": "Logistic",
+   "a": "Digitalization & Automation",
+   "x": "Future Transformation",
+   "k": "Manual to digital %",
+   "s": "New",
+   "y": [
+    "100%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "Mofajjol Hossen +1",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "35",
+   "d": "Planning",
+   "a": "Line Plan Accuracy (%)",
+   "x": "Operational Excellence",
+   "k": "Plan accuracy %",
+   "s": "96%",
+   "y": [
+    "97%",
+    "98%",
+    "98%",
+    "98%",
+    "98%"
+   ],
+   "l": "Md. Jahid Hasan +1",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "36",
+   "d": "Planning",
+   "a": "Plan Integration (Print, Quilt, Emb, Down, Template)",
+   "x": "Operational Excellence",
+   "k": "Task Progress %",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "37",
+   "d": "Planning",
+   "a": "Capacity Utilization (WH)",
+   "x": "Operational Excellence",
+   "k": "WH target vs reality",
+   "s": "9.99",
+   "y": [
+    "10",
+    "10",
+    "10",
+    "10",
+    "10"
+   ],
+   "l": "Md. Jahid Hasan +1",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "38",
+   "d": "Planning",
+   "a": "MPM Variance",
+   "x": "Cost Effectiveness",
+   "k": "MPM Variance %",
+   "s": "-86%",
+   "y": [
+    "-75%",
+    "-70%",
+    "-65%",
+    "-60%",
+    "-50%"
+   ],
+   "l": "Md. Jahid Hasan +1",
+   "o": "Continuous Performance Improvement",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "39",
+   "d": "Cutting",
+   "a": "CPOM Variance",
+   "x": "Cost Effectiveness",
+   "k": "Variance 0%",
+   "s": "3.23%",
+   "y": [
+    "3.00%",
+    "3.50%",
+    "4.00%",
+    "4.00%",
+    "4.50%"
+   ],
+   "l": "Md. Neyamot Hossain +15",
+   "o": "Continuous Performance Improvement",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "40",
+   "d": "Cutting",
+   "a": "Fabric Save – Booking vs Reality",
+   "x": "Cost Effectiveness",
+   "k": "Fabric savings via marker eff.",
+   "s": "New",
+   "y": [
+    "75%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "Md. Neyamot Hossain +15",
+   "o": "Optimize Value Chain",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "41",
+   "d": "Machine Maintenance",
+   "a": "Reducing Machine Down Time",
+   "x": "Operational Excellence",
+   "k": "Machine down time %",
+   "s": "4.83%",
+   "y": [
+    "4.50%",
+    "4.40%",
+    "4.30%",
+    "4.20%",
+    "4.00%"
+   ],
+   "l": "Md. Zahid Hasan +3",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "42",
+   "d": "Machine Maintenance",
+   "a": "QCO task done %",
+   "x": "Operational Excellence",
+   "k": "QCO Score",
+   "s": "—",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "43",
+   "d": "Machine Maintenance",
+   "a": "Advance Machine Readiness",
+   "x": "Operational Excellence",
+   "k": "Machine PP activities %",
+   "s": "89%",
+   "y": [
+    "90%",
+    "94%",
+    "98%",
+    "100%",
+    "100%"
+   ],
+   "l": "Md. Monir Hossain +3",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "44",
+   "d": "Machine Maintenance",
+   "a": "Reducing Sewing Spare Parts Cost",
+   "x": "Cost Effectiveness",
+   "k": "Cost savings spare parts",
+   "s": "4,157,721",
+   "y": [
+    "4,514,700",
+    "4,906,576",
+    "5,330,504",
+    "5,789,461",
+    "6,286,196"
+   ],
+   "l": "Md. Abu Zahid Biswas +2",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "45",
+   "d": "Technical",
+   "a": "Process duplication",
+   "x": "Operational Excellence",
+   "k": "Process duplication %",
+   "s": "New",
+   "y": [
+    "80%",
+    "85%",
+    "90%",
+    "98%",
+    "100%"
+   ],
+   "l": "Mahedi Hasan +1",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "46",
+   "d": "Technical",
+   "a": "PVC Pattern Tracking",
+   "x": "Planet",
+   "k": "PVC tracking by RFID",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Prosanto Kumer Sutrodhar",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "47",
+   "d": "Technical",
+   "a": "Skill Validation of technologist",
+   "x": "People",
+   "k": "Skill validation %",
+   "s": "New",
+   "y": [
+    "30%",
+    "35%",
+    "40%",
+    "45%",
+    "50%"
+   ],
+   "l": "Prosanto Kumer Sutrodhar",
+   "o": "Employee Empowerment",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "48",
+   "d": "Sewing",
+   "a": "Floor CPOM Variance",
+   "x": "Cost Effectiveness",
+   "k": "CPM variance %",
+   "s": "-4%",
+   "y": [
+    "-1.40%",
+    "-0.50%",
+    "0.30%",
+    "1.70%",
+    "1.50%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "49",
+   "d": "Sewing",
+   "a": "QCO Activities done %",
+   "x": "Operational Excellence",
+   "k": "QCO Score",
+   "s": "81%",
+   "y": [
+    "80.10%",
+    "82.40%",
+    "84.60%",
+    "87.00%",
+    "88.70%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "50",
+   "d": "Sewing",
+   "a": "Problem Solving % – Bottleneck",
+   "x": "Operational Excellence",
+   "k": "Problem Solving Score",
+   "s": "43%",
+   "y": [
+    "61.70%",
+    "66.30%",
+    "70.50%",
+    "74.50%",
+    "79.30%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "51",
+   "d": "Sewing",
+   "a": "Problem Solving % – Defect",
+   "x": "Operational Excellence",
+   "k": "Problem Solving Score",
+   "s": "71%",
+   "y": [
+    "74.60%",
+    "77.40%",
+    "79.50%",
+    "80.80%",
+    "82.80%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "52",
+   "d": "Sewing",
+   "a": "Problem Solving % – Housekeeping",
+   "x": "Operational Excellence",
+   "k": "Problem Solving Score",
+   "s": "78%",
+   "y": [
+    "85.40%",
+    "87.40%",
+    "89.30%",
+    "90.80%",
+    "91.40%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "53",
+   "d": "Sewing",
+   "a": "Extra Shipment %",
+   "x": "Operational Excellence",
+   "k": "Cut to ship %",
+   "s": "98.70%",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "54",
+   "d": "Sewing",
+   "a": "Operator Skill Utilization",
+   "x": "People",
+   "k": "Process-wise allocation %",
+   "s": "80%",
+   "y": [
+    "79%",
+    "82%",
+    "85%",
+    "88%",
+    "90%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "55",
+   "d": "Sewing",
+   "a": "Learning Curve Efficiency – Repeat",
+   "x": "Operational Excellence",
+   "k": "Efficiency",
+   "s": "50%",
+   "y": [
+    "52%",
+    "54%",
+    "55%",
+    "55%",
+    "57%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "56",
+   "d": "Sewing",
+   "a": "Learning Curve Efficiency – New",
+   "x": "Operational Excellence",
+   "k": "Efficiency",
+   "s": "44%",
+   "y": [
+    "47%",
+    "49%",
+    "50%",
+    "51%",
+    "52%"
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "57",
+   "d": "Finishing",
+   "a": "Sewing to pack (Finishing)",
+   "x": "Operational Excellence",
+   "k": "Sewing to pack %",
+   "s": "98.56%",
+   "y": [
+    "99.00%",
+    "99%",
+    "99.5%",
+    "99.5%",
+    "100%"
+   ],
+   "l": "Yeakub Ali Shahin +4",
+   "o": "Problem Thinking Culture",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "58",
+   "d": "Finishing",
+   "a": "Final Inspection Fail – Finishing Defect (ERP)",
+   "x": "Operational Excellence",
+   "k": "Finishing defect rate",
+   "s": "0.36%",
+   "y": [
+    "0.00%",
+    "0.00%",
+    "0.00%",
+    "0.00%",
+    "0.00%"
+   ],
+   "l": "Yeakub Ali Shahin +4",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "59",
+   "d": "Finishing",
+   "a": "Finishing CPOM Variance",
+   "x": "Cost Effectiveness",
+   "k": "CPM variance %",
+   "s": "-14.20%",
+   "y": [
+    "-10%",
+    "-7%",
+    "-5%",
+    "-3%",
+    "0%"
+   ],
+   "l": "Yeakub Ali Shahin +4",
+   "o": "Continuous Performance Improvement",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "60",
+   "d": "Finishing",
+   "a": "Manpower skill up as per skill list",
+   "x": "Operational Excellence",
+   "k": "Skill up number",
+   "s": "New",
+   "y": [
+    "50%",
+    "60%",
+    "70%",
+    "85%",
+    "100%"
+   ],
+   "l": "Yeakub Ali Shahin +4",
+   "o": "Continuous Performance Improvement",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "61",
+   "d": "Quality Control & Assurance",
+   "a": "Final Blocking Rate",
+   "x": "Operational Excellence",
+   "k": "Blocking rate",
+   "s": "0.42%",
+   "y": [
+    "2.00%",
+    "2%",
+    "2%",
+    "1%",
+    "1.00%"
+   ],
+   "l": "Nasir Uddin +5",
+   "o": "Problem Thinking Culture",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "62",
+   "d": "Quality Control & Assurance",
+   "a": "Quality Cost Optimizations",
+   "x": "Cost Effectiveness",
+   "k": "Budget vs reality",
+   "s": "-3.96%",
+   "y": [
+    "3.00%",
+    "5%",
+    "7%",
+    "8%",
+    "10.00%"
+   ],
+   "l": "Nasir Uddin +4",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "63",
+   "d": "Quality Control & Assurance",
+   "a": "Customer Claim/Feedback",
+   "x": "Operational Excellence",
+   "k": "0 customer claim",
+   "s": "0.50%",
+   "y": [
+    "0.00%",
+    "0.00%",
+    "0.00%",
+    "0.00%",
+    "0.00%"
+   ],
+   "l": "Nasir Uddin +5",
+   "o": "Problem Thinking Culture",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "64",
+   "d": "Quality Control & Assurance",
+   "a": "Technical Audit",
+   "x": "Operational Excellence",
+   "k": "Pass rate",
+   "s": "100%",
+   "y": [
+    "100%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "Md. Sabuj Sarker",
+   "o": "Problem Thinking Culture",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "65",
+   "d": "Quality Control & Assurance",
+   "a": "Increase Quality Empowerment / Autonomy",
+   "x": "People",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "100%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "Nasir Uddin +6",
+   "o": "Employee Empowerment",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "66",
+   "d": "Research & Development",
+   "a": "R&D CPOM Variance",
+   "x": "Cost Effectiveness",
+   "k": "CPM variance %",
+   "s": "57%",
+   "y": [
+    "-50%",
+    "-47%",
+    "-44%",
+    "-41%",
+    "-38%"
+   ],
+   "l": "Abu Baker",
+   "o": "Continuous Performance Improvement",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "67",
+   "d": "Research & Development",
+   "a": "Digital & autonomous R&D",
+   "x": "Future Transformation",
+   "k": "Integration %",
+   "s": "New",
+   "y": [
+    "100%",
+    "100%",
+    "100%",
+    "100%",
+    "100%"
+   ],
+   "l": "Abu Baker",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "68",
+   "d": "Research & Development",
+   "a": "Skill Validation for R&D staff",
+   "x": "People",
+   "k": "Autonomy %",
+   "s": "48%",
+   "y": [
+    "53%",
+    "58%",
+    "63%",
+    "68%",
+    "73%"
+   ],
+   "l": "Abu Baker",
+   "o": "Employee Empowerment",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "69",
+   "d": "Research & Development",
+   "a": "Waste reduction (pattern & materials) through reuse",
+   "x": "Planet",
+   "k": "Saving Quantity (Kg)",
+   "s": "3,798",
+   "y": [
+    "3,400",
+    "3,200",
+    "3,100",
+    "3,000",
+    "2,900"
+   ],
+   "l": "Abu Baker",
+   "o": "Optimize Value Chain",
+   "b": "Efficiency / Wastage"
+  },
+  {
+   "sl": "70",
+   "d": "Warehouse Management",
+   "a": "Delivery On Time",
+   "x": "Operational Excellence",
+   "k": "DOT%",
+   "s": "96%",
+   "y": [
+    "99%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Mr. Tipu +1",
+   "o": "Optimize Value Chain",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "71",
+   "d": "Warehouse Management",
+   "a": "Waste Control & Re-Used",
+   "x": "Cost Effectiveness",
+   "k": "Wastage Reduction %",
+   "s": "Stock & reuse base",
+   "y": [
+    "20% stock ↓ / 20% reuse ↑",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Mr. Imon",
+   "o": "Optimize Value Chain",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "72",
+   "d": "Warehouse Management",
+   "a": "Warehouse Automation & Digitalization",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "Base 20%",
+   "y": [
+    "20% improve",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Mr. Masud Karim",
+   "o": "Optimize Value Chain",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "73",
+   "d": "Warehouse Management",
+   "a": "CPM (Budget vs Reality)",
+   "x": "Cost Effectiveness",
+   "k": "Budget vs reality",
+   "s": "-5%",
+   "y": [
+    "-3%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Mr. Zamsed Ali",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "74",
+   "d": "Software Development",
+   "a": "Digital Product Passport & Blockchain Traceability",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "40%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "75",
+   "d": "Software Development",
+   "a": "Intelligent Digital Sample Dev. & Virtual Approval",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "76",
+   "d": "Software Development",
+   "a": "AI Workforce Intelligence & Operator Skill Optimization",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "77",
+   "d": "Software Development",
+   "a": "AI Enterprise Knowledge & Decision Assistant",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "78",
+   "d": "Software Development",
+   "a": "Production-to-Payroll & Incentive Automation",
+   "x": "People",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "79",
+   "d": "Software Development",
+   "a": "AI Production Planning & Shipment Risk Prediction",
+   "x": "Operational Excellence",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "80",
+   "d": "Software Development",
+   "a": "Autonomous IE & Smart Line Balancing",
+   "x": "Operational Excellence",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "81",
+   "d": "Software Development",
+   "a": "AI Supply Chain, Booking & Inventory Forecasting",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "82",
+   "d": "Software Development",
+   "a": "Autonomous ERP Workflow & Paperless Enterprise",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "83",
+   "d": "Software Development",
+   "a": "AI FG, Robotic WMS & Shipment Logistics",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "84",
+   "d": "Software Development",
+   "a": "AI Production Loss Intelligence & Root Cause",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "85",
+   "d": "Software Development",
+   "a": "Computer Vision Smart Quality & Carton Verification",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "86",
+   "d": "Software Development",
+   "a": "IoT Machine Energy & Predictive Maintenance",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "87",
+   "d": "Software Development",
+   "a": "Pattern & Marker Software Automation",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "80%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "88",
+   "d": "General IT",
+   "a": "Internal Security Operation Center (SOC)",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "80%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "89",
+   "d": "General IT",
+   "a": "Centralized IT Infrastructure & Smart CCTV",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "90",
+   "d": "General IT",
+   "a": "Zero Trust Security & Identity Access Mgmt",
+   "x": "Future Transformation",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Digital Data Transformation",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "91",
+   "d": "General IT",
+   "a": "Smart Network Modernization & Hardware Optimization",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "92",
+   "d": "General IT",
+   "a": "AI Smart Factory Safety & Security Monitoring",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "93",
+   "d": "General IT",
+   "a": "All Printer Management",
+   "x": "Cost Effectiveness",
+   "k": "Implementation %",
+   "s": "New",
+   "y": [
+    "20%",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Kamal Hossain +1",
+   "o": "Optimize Value Chain",
+   "b": "Cost Reduction"
+  },
+  {
+   "sl": "94",
+   "d": "Civil",
+   "a": "Material Reuse",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "15,548,343",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "95",
+   "d": "Civil",
+   "a": "Departmental Cost Reduction (CPM)",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "Var -25.33%",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "96",
+   "d": "Civil",
+   "a": "Labor Cost Saving",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "97",
+   "d": "Civil",
+   "a": "Rework Reduce",
+   "x": "Operational Excellence",
+   "k": "Reduction %",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "98",
+   "d": "Civil",
+   "a": "Cost Optimization from material",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "99",
+   "d": "Electrical",
+   "a": "Departmental Cost Reduction (CPM)",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "Var -7.86%",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "100",
+   "d": "Electrical",
+   "a": "Material Reuse",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "16,445,801",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "101",
+   "d": "Electrical",
+   "a": "Optimize electricity bill per output minute",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "102",
+   "d": "Electrical",
+   "a": "Solar Production Efficiency",
+   "x": "Operational Excellence",
+   "k": "Solar Production Eff. %",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "103",
+   "d": "Mechanical",
+   "a": "Departmental Cost Reduction (CPM)",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "Var -9.55%",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "104",
+   "d": "Mechanical",
+   "a": "Material Reuse",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "6,054,298",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "105",
+   "d": "Mechanical",
+   "a": "Optimize Fuel, LPG, Diesel cost per output minute",
+   "x": "Cost Effectiveness",
+   "k": "Savings Amount",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "—",
+   "o": "Not assigned",
+   "b": "Saving Amount"
+  },
+  {
+   "sl": "106",
+   "d": "Machine Maintenance (E&E)",
+   "a": "Machine Downtime Reduction (Special Machineries)",
+   "x": "Operational Excellence",
+   "k": "Machine down time %",
+   "s": "6%",
+   "y": [
+    "5.50%",
+    "5.00%",
+    "4.50%",
+    "4.25%",
+    "4.00%"
+   ],
+   "l": "Mirza Shamim Arman +4",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "107",
+   "d": "Machine Maintenance (E&E)",
+   "a": "On Time CAP Closing (Special & Sewing)",
+   "x": "Operational Excellence",
+   "k": "CAP Closing %",
+   "s": "New",
+   "y": [
+    "80%",
+    "85%",
+    "90%",
+    "92%",
+    "95%"
+   ],
+   "l": "Mirza Shamim Arman +8",
+   "o": "Not assigned",
+   "b": "Capacity increase"
+  },
+  {
+   "sl": "108",
+   "d": "Machine Maintenance (E&E)",
+   "a": "Spare Parts Cost Reduction (Special & Sewing)",
+   "x": "Cost Effectiveness",
+   "k": "Cost savings spare parts",
+   "s": "New",
+   "y": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "l": "Mirza Shamim Arman +8",
+   "o": "Not assigned",
+   "b": "Cost Reduction"
+  }
+ ]
+}
